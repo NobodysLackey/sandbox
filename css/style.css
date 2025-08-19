@@ -42,13 +42,13 @@ p {
 
 /* ========== CLASS VS ID ========== */
 .class-demo {
-  background: #f1faee;
+  background: #d1ff88;
   padding: 1rem;
   margin-bottom: 1rem;
 }
 
 #id-demo {
-  background: #a8dadc;
+  background: #f4ff94;
   padding: 1rem;
   margin-bottom: 2rem;
 }
@@ -63,7 +63,7 @@ p {
 }
 
 .flex-item {
-  background: #a8dadc;
+  background: #ffc766;
   padding: 1rem;
   flex: 1;
   text-align: center;
@@ -90,21 +90,22 @@ p {
 
 /* ========== BUTTON EXAMPLE ========== */
 .btn {
-  background: #1d3557;
+  background: #616161;
   color: #ffffff;
   border: none;
+  border-radius: 5px;
   padding: 0.75rem 1.5rem;
   cursor: pointer;
 }
 
 .btn:hover {
-  background: #457b9d;
+  background: #616161;
 }
 
 /* ========== PSEUDO-CLASS EXAMPLE ========== */
 ul.pseudo li:first-child {
   font-weight: bold;
-  color: #ed4242;
+  color: #ff179a;
 }
 
 ul.pseudo {
@@ -149,7 +150,7 @@ ul.pseudo {
   position: absolute;
   top: 10px;
   left: 10px;
-  background: #ed4242;
+  background: #ff6161;
   color: #ffffff;
   padding: 0.5rem 1rem;
 }

@@ -33,4 +33,6 @@ cd "sandbox" || exit 1
 code .
 open "./index.html"
 
-echo "🏖️  Sandbox is ready!"
+echo ""
+echo "🏖️  Sandbox is ready . . . "
+echo ""

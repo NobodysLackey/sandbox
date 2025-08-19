@@ -44,7 +44,7 @@ A script + starter files for spinning up quick sandboxes for teaching Unit 1 fun
 ### ***Credits***
 
 - [x] [ChatGPT for Script Tailoring](https://www.chatgpt.com)
-- [x] [ImgBB for Image Hosting](https://www.imgbb.com)
+- [x] [Imgur for Image Hosting](https://www.imgur.com)
 
 ***
 
